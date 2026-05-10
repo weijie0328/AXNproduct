@@ -89,7 +89,17 @@ DB_PASSWORD=</code></pre>
     <tr>
         <td>POST</td>
         <td>/api/products</td>
-        <td>Create product</td>
+        <td>
+            Create product <br>
+            {
+              "category_id": 1,
+              "name": "Laptop",
+              "description": "Gaming laptop with RTX GPU",
+              "price": 5000,
+              "stock": 10,
+              "supplier_ids": [1, 2]
+            }
+        </td>
     </tr>
     <tr>
         <td>GET</td>

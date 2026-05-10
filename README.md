@@ -73,7 +73,7 @@ DB_PASSWORD=</code></pre>
 
 <hr>
 
-<h2>📦 API Endpoints (Authorization Bearer {token} get from Sactum response )</h2>
+<h2>📦 API Endpoints (Authorization Bearer {token} get from Sanctum response )</h2>
 
 <table border="1" cellpadding="6">
     <tr>

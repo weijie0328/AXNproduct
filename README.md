@@ -58,7 +58,7 @@ DB_PASSWORD=</code></pre>
 
 <h4>Request</h4>
 <pre><code>{
-  "email": "test@example.com",
+  "email": "test1@example.com",
   "password": "password"
 }</code></pre>
 
